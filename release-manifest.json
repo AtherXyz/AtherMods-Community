@@ -22,20 +22,20 @@
   "ather_modpack": [
     {
       "name": "Ather Perspective Mobile",
-      "version": "0.1.4-alpha32-dst303-fog",
+      "version": "0.1.4-alpha33-dst303-planet",
       "role": "client",
-      "filename": "Ather-Perspective-Mobile-0.1.4-alpha32-dst303-fog.zip",
-      "bytes": 9137106,
-      "sha256": "0d0287e3098e6b7849af0f6cf78c7c88b7607f38e98bb10ee9003d759e94bcf4",
+      "filename": "Ather-Perspective-Mobile-0.1.4-alpha33-dst303-planet.zip",
+      "bytes": 9141593,
+      "sha256": "e46ebd2d0df23f220fec73c22f6805d8ee3c63e4750efc85761747290f5685a9",
       "id": "ather-perspective-mobile",
       "author": "Ather",
-      "description_es": "Correccion de niebla de distancia y bruma de suelo para DST Android 3.0.3, camara libre durante cadenas de Accion/Repetir y compatibilidad con 2.3.1 y escritorio.",
-      "description_en": "Fix distance fog and ground haze for DST Android 3.0.3, free camera during Action/Repeat chains, preserving 2.3.1 and desktop compatibility.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-perspective-v0.1.4-alpha32-dst303-fog/Ather-Perspective-Mobile-0.1.4-alpha32-dst303-fog.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-perspective-v0.1.4-alpha32-dst303-fog",
+      "description_es": "Curvatura planetaria polar en la zona superior (arboles siguen la curva, base e iconos intactos) con controles en vivo, mas niebla de distancia DST Android 3.0.3 y compatibilidad 2.3.1/escritorio.",
+      "description_en": "Upper polar planet curvature filter (trees follow horizon curvature, lower ground and HUD stay flat) with live controls, plus DST Android 3.0.3 distance fog and 2.3.1/desktop compatibility.",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-perspective-v0.1.4-alpha33-dst303-planet/Ather-Perspective-Mobile-0.1.4-alpha33-dst303-planet.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-perspective-v0.1.4-alpha33-dst303-planet",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
       "validation_status": "AUTOMATIC_PARTIAL_NATIVE_PHYSICAL_PENDING",
-      "release_revision": 32
+      "release_revision": 33
     },
     {
       "name": "Ather Alone Android",
