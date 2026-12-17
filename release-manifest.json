@@ -1,7 +1,7 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-11-10",
+  "date": "2026-12-17",
   "languages": [
     "es",
     "en"
@@ -22,19 +22,20 @@
   "ather_modpack": [
     {
       "name": "Ather Perspective Mobile",
-      "version": "0.1.4-alpha30-repeat-lifecycle",
+      "version": "0.1.4-alpha32-dst303-fog",
       "role": "client",
-      "filename": "Ather-Perspective-Mobile-0.1.4-alpha30-repeat-lifecycle.zip",
-      "bytes": 8926319,
-      "sha256": "34f835cd15dbbef5106e8cf4009761a197758d52e7b1f1f2bf4a7fa6b27d55f5",
+      "filename": "Ather-Perspective-Mobile-0.1.4-alpha32-dst303-fog.zip",
+      "bytes": 9137106,
+      "sha256": "0d0287e3098e6b7849af0f6cf78c7c88b7607f38e98bb10ee9003d759e94bcf4",
       "id": "ather-perspective-mobile",
       "author": "Ather",
-      "description_es": "Interacciones contextuales y trabajo continuo CHOP/MINE/DIG al mantener pulsado; cadena tras2s, objetivo al pecho y protección de callbacks de una interfaz anterior.",
-      "description_en": "Contextual interactions and continuous held CHOP/MINE/DIG work; chaining after2s, chest targeting and protection against callbacks from a previous interface.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-mods-20261109-alpha158-pack31/Ather-Perspective-Mobile-0.1.4-alpha30-repeat-lifecycle.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-mods-20261109-alpha158-pack31",
+      "description_es": "Correccion de niebla de distancia y bruma de suelo para DST Android 3.0.3, camara libre durante cadenas de Accion/Repetir y compatibilidad con 2.3.1 y escritorio.",
+      "description_en": "Fix distance fog and ground haze for DST Android 3.0.3, free camera during Action/Repeat chains, preserving 2.3.1 and desktop compatibility.",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-perspective-v0.1.4-alpha32-dst303-fog/Ather-Perspective-Mobile-0.1.4-alpha32-dst303-fog.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-perspective-v0.1.4-alpha32-dst303-fog",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-      "validation_status": "AUTOMATIC_PARTIAL_NATIVE_PHYSICAL_PENDING"
+      "validation_status": "AUTOMATIC_PARTIAL_NATIVE_PHYSICAL_PENDING",
+      "release_revision": 32
     },
     {
       "name": "Ather Alone Android",
