@@ -9,15 +9,15 @@
   "product_status": "TESTER_ALPHA_PARTIAL_VALIDATION",
   "release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-mods-20261109-alpha158-pack31",
   "application": {
-    "name": "Ather Mods",
-    "version": "0.14.2-alpha160-alone22",
-    "filename": "AtherMods_0.14.2-alpha160-alone22.apk",
-    "bytes": 17388294,
-    "sha256": "ce897bf176d5b2462c4fd051541b810b323c4283f07426caa979f643f564c414",
-    "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.14.2-alpha160-alone22/AtherMods_0.14.2-alpha160-alone22.apk",
-    "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.14.2-alpha160-alone22",
+    "name": "Ather Mods 0.16.1-alpha171-dst303-alone23",
+    "version": "0.16.1-alpha171-dst303-alone23",
+    "filename": "AtherMods_0.16.1-alpha171-dst303-alone23.apk",
+    "bytes": 17474310,
+    "sha256": "96e89bec972f5300ecd856f0c6c10a9007905b8aaae230d8afdef5c23271eaa0",
+    "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.16.1-alpha171-dst303-alone23/AtherMods_0.16.1-alpha171-dst303-alone23.apk",
+    "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.1-alpha171-dst303-alone23",
     "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-    "validation_status": "AUTOMATIC_PARTIAL_NATIVE_UI_PHYSICAL_PENDING"
+    "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING"
   },
   "ather_modpack": [
     {
@@ -973,5 +973,5 @@
   },
   "validation_notice": "No new gameplay tests in this publication; exact latest cohort not physically validated / Sin pruebas nuevas del juego en esta publicación; conjunto reciente exacto no validado físicamente",
   "rights_notice": "Original credits/notices retained; availability grants no new license / Créditos y avisos originales conservados; la disponibilidad no concede licencia nueva",
-  "application_release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.14.2-alpha160-alone22"
+  "application_release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.1-alpha171-dst303-alone23"
 }
