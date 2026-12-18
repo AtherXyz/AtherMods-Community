@@ -59,22 +59,22 @@
       "release_revision": 26
     },
     {
-      "name": "Lovely Tallbird Family (Español) 26.12.17",
-      "version": "26.12.17-ather-r42-es",
+      "name": "Lovely Tallbird Family (ES)",
+      "version": "26.12.18-ather-r43-es",
       "role": "server",
-      "filename": "Lovely-Tallbird-Family-Android-26.12.17-ather-r42-es.zip",
-      "bytes": 110229544,
-      "sha256": "7f76d5d9e1f2b665350da2be53d26cff4b27e3a28d1ce3385803fb3e9793aad7",
+      "filename": "Lovely-Tallbird-Family-Android-26.12.18-ather-r43-es.zip",
+      "bytes": 109791947,
+      "sha256": "6c0805192ff86728f4cd8425c23ce156e744a2325e37f32a3dc67f4dba16e720",
       "id": "lovely-tallbird-family",
       "author": "over_dragon、Guto",
       "description_es": "Workshop 26.12.17 adaptado a Android 3.0.3: 71 texturas RGBA8888 (sin error GL 0x500), HUD movil y traduccion completa al espanol.",
       "description_en": "Workshop 26.12.17 adapted for Android 3.0.3: 71 RGBA8888 textures (fixes GL 0x500), mobile HUD, and full Spanish translation.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/lovely-tallbird-26.12.17-r42-es/Lovely-Tallbird-Family-Android-26.12.17-ather-r42-es.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/lovely-tallbird-26.12.17-r42-es",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/lovely-tallbird-26.12.18-r43-es/Lovely-Tallbird-Family-Android-26.12.18-ather-r43-es.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/lovely-tallbird-26.12.18-r43-es",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
       "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
       "family_id": "lovely-tallbird-family",
-      "release_revision": 42
+      "release_revision": 43
     },
     {
       "name": "Ather Slots Alfa 0.4.0-alpha17-polish",
