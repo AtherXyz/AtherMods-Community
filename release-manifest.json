@@ -13,11 +13,14 @@
     "version": "0.16.1-alpha171-dst303-alone23",
     "filename": "AtherMods_0.16.1-alpha171-dst303-alone23.apk",
     "bytes": 17474310,
-    "sha256": "96e89bec972f5300ecd856f0c6c10a9007905b8aaae230d8afdef5c23271eaa0",
+    "sha256": "2661aae9b1a88208bcfe4cbe7117c39dd2514e2cabbf62cb28f3a2f94dce4976",
     "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.16.1-alpha171-dst303-alone23/AtherMods_0.16.1-alpha171-dst303-alone23.apk",
     "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.1-alpha171-dst303-alone23",
     "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-    "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING"
+    "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
+    "version_name": "0.16.1-alpha172-dst303-alone24",
+    "version_code": 172,
+    "url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.16.1-alpha172-dst303-alone24/AtherMods_0.16.1-alpha172-dst303-alone24.apk"
   },
   "ather_modpack": [
     {
@@ -40,11 +43,11 @@
     },
     {
       "name": "Ather Alone Android",
-      "version": "0.1.0-alpha23-dst303",
+      "version": "0.1.0-alpha24-dst303",
       "role": "server",
       "filename": "Ather-Alone-0.1.0-alpha23-dst303.zip",
-      "bytes": 242953,
-      "sha256": "73d0f3e16032870e7c93fa265962fda6bcb6abb80bb4b97cd5c64779b36504f5",
+      "bytes": 239353,
+      "sha256": "7a8cf5e58c86c33d33ba52ff0b738248acafd406f233e27e01903161dec3e828",
       "id": "ather-alone",
       "author": "LaoWang; adaptación Android Ather (referencia Jeff)",
       "description_es": "Adaptado a DST Android 3.0.3: fix de ShardIndex:Save, mutatedbirdmanager, APIs eliminadas y protección al entrar tras elegir personaje.",
@@ -55,7 +58,9 @@
       "validation_status": "AUTOMATIC_PARTIAL_NATIVE_PHYSICAL_PENDING",
       "requires_manager": "0.14.2-alpha160-alone22",
       "family_id": "ather-alone",
-      "release_revision": 23
+      "release_revision": 24,
+      "url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.1.0-alpha24-alone-dst303/Ather-Alone-0.1.0-alpha24-dst303.zip",
+      "summary": "Un solo mundo activo para partidas locales con cuevas en DST 3.0.3 (con trazas de spawn y guardas)"
     },
     {
       "name": "Lovely Tallbird Family (Español) 26.12.17",
