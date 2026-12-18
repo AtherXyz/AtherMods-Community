@@ -59,11 +59,11 @@
     },
     {
       "name": "Lovely Tallbird Family (Español) 26.12.17",
-      "version": "26.12.17-ather-r41-es",
+      "version": "26.12.17-ather-r42-es",
       "role": "server",
       "filename": "Lovely-Tallbird-Family-Android-26.12.17-ather-r41-es.zip",
-      "bytes": 77545641,
-      "sha256": "fac690492b3c4d88d3fcd0b84cad86178971b6d4caa76c5743a3ab7e91e76a02",
+      "bytes": 110229544,
+      "sha256": "7f76d5d9e1f2b665350da2be53d26cff4b27e3a28d1ce3385803fb3e9793aad7",
       "id": "lovely-tallbird-family",
       "author": "over_dragon、Guto",
       "description_es": "Workshop 26.12.17 adaptado a DST Android 3.0.3 (fix HUD PushToast, bancos r41 aislados, skins móvil) con traducción completa al español y Manual de tallbirdología.",
@@ -73,7 +73,9 @@
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
       "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
       "family_id": "lovely-tallbird-family",
-      "release_revision": 41
+      "release_revision": 42,
+      "url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/lovely-tallbird-26.12.17-r42-es/Lovely-Tallbird-Family-Android-26.12.17-ather-r42-es.zip",
+      "summary": "Workshop 26.12.17 adaptado a Android 3.0.3 (texturas RGBA8888 sin error GL 0x500, HUD movil y traduccion completa al espanol)"
     },
     {
       "name": "Ather Slots",
