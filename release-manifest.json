@@ -1,7 +1,7 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "languages": [
     "es",
     "en"
@@ -55,18 +55,18 @@
       "requires_manager": "0.14.2-alpha160-alone22"
     },
     {
-      "name": "Lovely Tallbird Family r40-egg1",
-      "version": "26.10.16-ather-r40-egg1",
+      "name": "Lovely Tallbird Family (Español) 26.12.17",
+      "version": "26.12.17-ather-r41-es",
       "role": "server",
-      "filename": "Lovely-Tallbird-Family-Android-r40-egg1.zip",
-      "bytes": 84554752,
-      "sha256": "a66ba92522157baace45de0ad5652538efcff4ab97f64898d102cbc3e97f05e1",
-      "id": "lovely-tallbird-family-android-r40-egg1",
+      "filename": "Lovely-Tallbird-Family-Android-26.12.17-ather-r41-es.zip",
+      "bytes": 77545641,
+      "sha256": "fac690492b3c4d88d3fcd0b84cad86178971b6d4caa76c5743a3ab7e91e76a02",
+      "id": "lovely-tallbird-family-android-26-12-17-r41-es",
       "author": "over_dragon、Guto",
-      "description_es": "Corrección de colisión de recursos para huevo/nido; otros casos de invisibilidad requieren validación.",
-      "description_en": "Egg/nest resource-collision correction; other invisibility cases need validation.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-mods-20261109-alpha158-pack31/Lovely-Tallbird-Family-Android-r40-egg1.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-mods-20261109-alpha158-pack31",
+      "description_es": "Workshop 26.12.17 adaptado a DST Android 3.0.3 (fix HUD PushToast, bancos r41 aislados, skins móvil) con traducción completa al español y Manual de tallbirdología.",
+      "description_en": "Workshop 26.12.17 adapted for DST Android 3.0.3 (HUD PushToast fix, isolated r41 banks, mobile skin loader) with full Spanish translation including the Tallbirdology Manual.",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/lovely-tallbird-26.12.17-r41-es/Lovely-Tallbird-Family-Android-26.12.17-ather-r41-es.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/lovely-tallbird-26.12.17-r41-es",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
       "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING"
     },
