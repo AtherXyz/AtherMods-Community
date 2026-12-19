@@ -1,7 +1,7 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "languages": [
     "es",
     "en"
@@ -60,21 +60,21 @@
     },
     {
       "name": "Lovely Tallbird Family (ES)",
-      "version": "26.12.18-ather-r43-es",
+      "version": "26.12.19-ather-r44-es",
       "role": "server",
-      "filename": "Lovely-Tallbird-Family-Android-26.12.18-ather-r43-es.zip",
-      "bytes": 109791947,
-      "sha256": "6c0805192ff86728f4cd8425c23ce156e744a2325e37f32a3dc67f4dba16e720",
+      "filename": "Lovely-Tallbird-Family-Android-26.12.19-ather-r44-es.zip",
+      "bytes": 109791982,
+      "sha256": "0e5a9e90f966b5c0b57596f952844fef6ba59fa6725ae6d66d8739c8c4004979",
       "id": "lovely-tallbird-family",
       "author": "over_dragon、Guto",
       "description_es": "Workshop 26.12.17 adaptado a Android 3.0.3: 71 texturas RGBA8888 (sin error GL 0x500), HUD movil y traduccion completa al espanol.",
       "description_en": "Workshop 26.12.17 adapted for Android 3.0.3: 71 RGBA8888 textures (fixes GL 0x500), mobile HUD, and full Spanish translation.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/lovely-tallbird-26.12.18-r43-es/Lovely-Tallbird-Family-Android-26.12.18-ather-r43-es.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/lovely-tallbird-26.12.18-r43-es",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/lovely-tallbird-26.12.19-r44-es/Lovely-Tallbird-Family-Android-26.12.19-ather-r44-es.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/lovely-tallbird-26.12.19-r44-es",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
       "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
       "family_id": "lovely-tallbird-family",
-      "release_revision": 43
+      "release_revision": 44
     },
     {
       "name": "Ather Slots Alfa 0.4.0-alpha17-polish",
