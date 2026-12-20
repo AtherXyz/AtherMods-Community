@@ -1,7 +1,7 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "languages": [
     "es",
     "en"
@@ -197,20 +197,21 @@
     },
     {
       "name": "[BETA]Rideable Grass Gator",
-      "version": "26.10.24-ather-opt2",
+      "version": "26.12.20-ather-r20-knightfix",
       "role": "server",
-      "filename": "workshop-3644117429-mobile-r19-opt2.zip",
-      "bytes": 67355977,
-      "sha256": "d3a8cf6cfd824baf0ef07451c4a7e4280cce0dcf99a1f02ed0c0858cfede7cb2",
+      "filename": "Rideable-Grass-Gator-Android-26.12.20-ather-r20-knightfix.zip",
+      "bytes": 67729655,
+      "sha256": "845f38d1a130d624042a570440bdf2290c4b199e9f777d5075b5ba6eb03e186e",
       "id": "workshop-3644117429-mobile-r19-opt2",
       "author": "ZGY & 翊Alonesaur & 鬼刀御流",
-      "description_es": "Paquete y recursos optimizados manteniendo detalle y animaciones.",
-      "description_en": "Optimized package and resources retaining detail and animations.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-mods-20261109-alpha158-pack31/workshop-3644117429-mobile-r19-opt2.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-mods-20261109-alpha158-pack31",
+      "description_es": "Paquete Android optimizado con precarga en modmain.lua de los cascos y armaduras de caballero (helmet_knight_wood, armor_knight_wood, helmet_knight_dragonfly, armor_knight_dragonfly).",
+      "description_en": "Optimized Android package with modmain.lua preload of knight helmets and armors (helmet_knight_wood, armor_knight_wood, helmet_knight_dragonfly, armor_knight_dragonfly).",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/rideable-grass-gator-26.12.20-r20-knightfix/Rideable-Grass-Gator-Android-26.12.20-ather-r20-knightfix.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/rideable-grass-gator-26.12.20-r20-knightfix",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-      "validation_status": "IMPLEMENTED_NATIVE_PHYSICAL_PENDING",
-      "family_id": "workshop-3644117429"
+      "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
+      "family_id": "workshop-3644117429",
+      "release_revision": 20
     },
     {
       "name": "Seeds don't rot",
