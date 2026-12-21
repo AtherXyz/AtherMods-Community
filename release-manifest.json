@@ -1,7 +1,7 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "languages": [
     "es",
     "en"
@@ -22,21 +22,21 @@
   },
   "ather_modpack": [
     {
-      "name": "Ather Perspective - Android + Desktop 0.1.4-alpha38-dst303-playerinfo",
-      "version": "0.1.4-alpha38-dst303-playerinfo",
+      "name": "Ather Perspective - Android + Desktop 0.1.4-alpha39-dst303-shadowcompass",
+      "version": "0.1.4-alpha39-dst303-shadowcompass",
       "role": "client",
-      "filename": "Ather-Perspective-Mobile-0.1.4-alpha38-dst303-playerinfo.zip",
-      "bytes": 9216953,
-      "sha256": "5941881bd11d5c2e3abbd187670f9a8e9dcb2b4090e6b09e03bb2cae58006ede",
+      "filename": "Ather-Perspective-Mobile-0.1.4-alpha39-dst303-shadowcompass.zip",
+      "bytes": 9254392,
+      "sha256": "4c5de04e2a5212da75aaf55b3504f0000ce169318db27730a0bf086cdb5123f3",
       "id": "ather-perspective-mobile",
       "author": "Ather",
-      "description_es": "Ather Perspective Android/Desktop con multitouch corregido, curvatura planeta y fix de scripts/playerinfo.lua para abrir Información del personaje y puntos de habilidad.",
-      "description_en": "Ather Perspective Android/Desktop with multitouch fix, planet curvature and scripts/playerinfo.lua fix so Character Info and skill trees open properly.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-perspective-v0.1.4-alpha38-dst303-playerinfo/Ather-Perspective-Mobile-0.1.4-alpha38-dst303-playerinfo.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-perspective-v0.1.4-alpha38-dst303-playerinfo",
+      "description_es": "Ather Perspective Android/Desktop con sombra proyectada de rango máximo de ataque hacia el jugador, brújula rotatoria 360° minimalista tipo shooter, multitouch corregido, curvatura planeta y fix de Información del personaje.",
+      "description_en": "Ather Perspective Android/Desktop with projected creature max-attack-range shadows toward the player, minimalist 360° shooter compass ribbon, multitouch fix, planet curvature and Character Info fix.",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-perspective-v0.1.4-alpha39-dst303-shadowcompass/Ather-Perspective-Mobile-0.1.4-alpha39-dst303-shadowcompass.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-perspective-v0.1.4-alpha39-dst303-shadowcompass",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
       "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
-      "release_revision": 38,
+      "release_revision": 39,
       "family_id": "ather-perspective-mobile"
     },
     {
