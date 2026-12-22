@@ -1,24 +1,24 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "languages": [
     "es",
     "en"
   ],
   "product_status": "TESTER_ALPHA_PARTIAL_VALIDATION",
-  "release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-mods-20261109-alpha158-pack31",
+  "release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.2-alpha183-dst303-rebootrecovery",
   "application": {
     "name": "Ather Mods 0.16.2-alpha182-dst303-animpreload",
-    "version": "0.16.2-alpha182-dst303-animpreload",
-    "filename": "AtherMods_0.16.2-alpha182-dst303-animpreload.apk",
+    "version": "0.16.2-alpha183-dst303-rebootrecovery",
+    "filename": "AtherMods_0.16.2-alpha183-dst303-rebootrecovery.apk",
     "bytes": 17482502,
-    "sha256": "9aefa25eafa7b8769a163b765bd40e8483c82d7a6cc1983fd0f16ab1a1cedc36",
-    "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.16.2-alpha182-dst303-animpreload/AtherMods_0.16.2-alpha182-dst303-animpreload.apk",
-    "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.16.2-alpha182-dst303-animpreload/AtherMods_0.16.2-alpha182-dst303-animpreload.apk",
+    "sha256": "cd4a1d7df14abbd79c8cf6052c6057b35f7e59915ff691fc53fe3743e82dc188",
+    "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/v0.16.2-alpha183-dst303-rebootrecovery/AtherMods_0.16.2-alpha183-dst303-rebootrecovery.apk",
+    "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.2-alpha183-dst303-rebootrecovery",
     "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-    "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
-    "version_code": 182
+    "validation_status": "VERIFIED_LIVE_Z60_ANDROID15",
+    "version_code": 183
   },
   "ather_modpack": [
     {
@@ -1006,5 +1006,5 @@
   },
   "validation_notice": "No new gameplay tests in this publication; exact latest cohort not physically validated / Sin pruebas nuevas del juego en esta publicación; conjunto reciente exacto no validado físicamente",
   "rights_notice": "Original credits/notices retained; availability grants no new license / Créditos y avisos originales conservados; la disponibilidad no concede licencia nueva",
-  "application_release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.2-alpha182-dst303-animpreload"
+  "application_release_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/v0.16.2-alpha183-dst303-rebootrecovery"
 }
