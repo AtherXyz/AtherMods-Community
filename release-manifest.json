@@ -1,7 +1,7 @@
 {
   "schema": "ather.workshop.catalog.v1",
   "repository": "AtherXyz/AtherMods-Community",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "languages": [
     "es",
     "en"
@@ -95,20 +95,22 @@
       "release_revision": 18
     },
     {
-      "name": "Ather Utility (Combo Counter)",
-      "version": "0.2.0-alpha13-details",
+      "name": "utility 💬 💬 (Idea Deck)",
+      "version": "0.2.0-alpha14-ideadeck",
       "role": "client",
-      "filename": "Ather-Utility-0.2.0-alpha13-details.zip",
-      "bytes": 80729,
-      "sha256": "6efc48e7a6310d61f425cdb54884a743b220138dde2705ed035679e2fe638177",
+      "filename": "Ather-Utility-0.2.0-alpha14-ideadeck.zip",
+      "bytes": 190233,
+      "sha256": "4049371d6b8861ab20ffd004acf64955825fa25ef4e2806415f19182297d0d1e",
       "id": "ather-utility",
       "author": "Ather",
-      "description_es": "Evolución de Combo: plazo1,2s, información al tocar, viñetas legibles y paginadas, avisos de desgaste/luz/herramientas; acciones al tocar. Item Info opcional. Sustituye al Combo antiguo.",
-      "description_en": "Evolves Combo:1.2s window, tap information, readable paginated bubbles and wear/light/tool notices; explicit tap actions. Optional Item Info support. Replaces old Combo.",
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-mods-20261109-alpha158-pack31/Ather-Utility-0.2.0-alpha13-details.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-mods-20261109-alpha158-pack31",
+      "description_es": "Pensamientos Modelo 3 sobre la cabeza (0-10s) + Mazo Horizontal de Cartas Ideas a la izquierda: recarga/comida en 1 toque priorizando mochila izq.->der., clima/estación/temperatura/luna, deslizar para rotar, mantener presionado para descartar, auto-limpieza a 1 min y widgets editables.",
+      "description_en": "Model 3 overhead thoughts (0-10s) + left Horizontal Idea Card Deck: 1-tap backpack-first recharge/food, daily weather/season/temp/moon card, swipe to cycle, long-press to dismiss, 1-min auto-expire, and editable HUD widgets.",
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-utility-v0.2.0-alpha14-ideadeck/Ather-Utility-0.2.0-alpha14-ideadeck.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-utility-v0.2.0-alpha14-ideadeck",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-      "validation_status": "AUTOMATIC_PARTIAL_NATIVE_PHYSICAL_PENDING"
+      "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
+      "family_id": "ather-utility",
+      "release_revision": 14
     },
     {
       "name": "Snow Tile Disabler",
@@ -573,19 +575,22 @@
     },
     {
       "id": "ather-combo-counter-attack",
-      "name": "Ather Combo Counter Attack",
+      "name": "utility 💬 💬 (Idea Deck)",
       "description": "",
-      "version": "0.1.0-alpha6-client",
+      "version": "0.2.0-alpha14-ideadeck",
       "author": "Ather",
       "role": "client",
-      "filename": "Ather-Combo-Counter-Attack-0.1.0-alpha6-client.zip",
-      "sha256": "9d6b724a028565efd133ba0e00a9dc97ed83b9abf7d19296fa1566147cd7a5c9",
-      "bytes": 5503,
-      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-modpack-two-mods-20261030-r1/Ather-Combo-Counter-Attack-0.1.0-alpha6-client.zip",
-      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-modpack-two-mods-20261030-r1",
-      "validation_status": "ATHER_REPORTED_PHYSICAL_ACCEPTANCE",
+      "filename": "Ather-Utility-0.2.0-alpha14-ideadeck.zip",
+      "sha256": "4049371d6b8861ab20ffd004acf64955825fa25ef4e2806415f19182297d0d1e",
+      "bytes": 190233,
+      "download_url": "https://github.com/AtherXyz/AtherMods-Community/releases/download/ather-utility-v0.2.0-alpha14-ideadeck/Ather-Utility-0.2.0-alpha14-ideadeck.zip",
+      "github_url": "https://github.com/AtherXyz/AtherMods-Community/releases/tag/ather-utility-v0.2.0-alpha14-ideadeck",
+      "validation_status": "AUTOMATIC_CHECKS_NATIVE_PHYSICAL_PENDING",
       "distribution_status": "PUBLIC_DOWNLOAD_AVAILABLE",
-      "family_id": "ather-utility"
+      "family_id": "ather-utility",
+      "release_revision": 14,
+      "description_es": "Pensamientos Modelo 3 sobre la cabeza (0-10s) + Mazo Horizontal de Cartas Ideas a la izquierda: recarga/comida en 1 toque priorizando mochila izq.->der., clima/estación/temperatura/luna, deslizar para rotar, mantener presionado para descartar, auto-limpieza a 1 min y widgets editables.",
+      "description_en": "Model 3 overhead thoughts (0-10s) + left Horizontal Idea Card Deck: 1-tap backpack-first recharge/food, daily weather/season/temp/moon card, swipe to cycle, long-press to dismiss, 1-min auto-expire, and editable HUD widgets."
     },
     {
       "id": "ather-slots",
